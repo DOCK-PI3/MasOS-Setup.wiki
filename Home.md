@@ -1,6 +1,6 @@
 # Welcome to the MasOS-Setup wiki!
 
-![center](https://github.com/DOCK-PI3/MasOS-Setup/blob/master/scriptmodules/supplementary/emulationstation/masOS.svg)
+![center](https://github.com/DOCK-PI3/MasOS-Setup/blob/master/scriptmodules/supplementary/retropiemenu/icons/raspiconfig.png)
 
 **## Instalación limpia en Raspberry pi con Raspbian guía rápida para noobs.**
 NOTA: Para usar MasOS-Setup se recomienda un sistema limpio para su instalación como raspbian streech [Lite](http://downloads.raspberrypi.org/raspbian/images/raspbian-2018-06-29/2018-06-27-raspbian-stretch.zip) o [Desktop](http://downloads.raspberrypi.org/raspbian/images/raspbian-2018-06-29/2018-06-27-raspbian-stretch.zip).
