@@ -1,4 +1,3 @@
-### ###################### ubuntu ######################
  ### Instalación limpia de MasOS en PC con Debian/Ubuntu guía rápida para noobs.
 NOTA: Para usar MasOS-Setup en PC se recomienda un sistema limpio para su instalación como UBUNTU SERVER [Sever](http://releases.ubuntu.com/xenial/ubuntu-16.04.4-server-amd64.iso) o [Desktop](http://releases.ubuntu.com/xenial/ubuntu-16.04.4-desktop-amd64.iso).Esos sistemas son de 64bit si solo tienen 32bit pueden bajar la imagen desde [Ubuntu Release](http://releases.ubuntu.com) ,las versiones compatibles son la 14.04 y la 16.04 ,se recomienda usar la 16.04 en cualquier sabor de ubuntu.
 ------------------------------------------
