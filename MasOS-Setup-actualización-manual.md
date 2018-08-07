@@ -1,6 +1,7 @@
 Si ya descargo en su home el script y lo quiere actualizar manualmente siga estos pasos:
 
-1º- Desde la consola escriba ..."**son 4 comandos**, presione **enter** después de cada uno"
+- Desde la consola escriba ...
+NOTA: "**son 4 comandos**, presione **enter** después de cada uno"
 cd
 sudo rm -R MasOS-Setup/
 git clone --depth=1 https://github.com/DOCK-PI3/MasOS-Setup.git
