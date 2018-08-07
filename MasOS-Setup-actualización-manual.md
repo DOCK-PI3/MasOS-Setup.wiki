@@ -1,6 +1,7 @@
 Si ya descargo en su home el script y lo quiere actualizar manualmente siga estos pasos:
 
 - Desde la consola escriba ...
+
 NOTA: "**son 4 comandos**, presione **enter** después de cada uno"
 ***
 cd
