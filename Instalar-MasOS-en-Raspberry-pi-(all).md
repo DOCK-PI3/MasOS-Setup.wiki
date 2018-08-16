@@ -22,5 +22,13 @@ NOTA: Para usar MasOS-Setup se recomienda un sistema limpio para su instalación
 
 7º sudo ./masos_setup.sh
 
-8º .......... Reiniciar sistema. Nota: antes de reiniciar pueden ir a ... configuration / tools ,luego a ... autostart y activar el inicio automático de emulationstation. También pueden instalar y configurar samba para añadir ficheros en carpetas compartidas.
+8º "PARA PONER EMULATIONSTATION EN ESPAÑOL,INGRESAR ESTOS CUATRO COMANDOS DESDE PUTTY"x ejemplo.
+sudo apt-get install -y libboost-all-dev
+sudo killall emulationstation
+sudo cp -R /home/pi/MasOS-Setup/scriptmodules/extras/es_idioma/* /opt/masos/supplementary/emulationstation/
+
+NOTA: antes de reiniciar pueden ir a ... configuration / tools ,luego a ... autostart y activar el inicio automático de emulationstation. También pueden instalar y configurar samba para añadir ficheros en carpetas compartidas.
+
+sudo reboot 
+
 ------------------------------------------------------
