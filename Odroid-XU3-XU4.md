@@ -1,7 +1,7 @@
 ## INSTALAR MasOS EN Odroid XU3 Y XU4
 
 
-This is a guide on how to build RetroPie on the Odroid XU3/XU4. This is assuming you are starting with a prebuilt image of Ubuntu 16.04 Minimal from HardKernel's Website:
+This is a guide on how to build MasOS on the Odroid XU3/XU4. This is assuming you are starting with a prebuilt image of Ubuntu 16.04 Minimal from HardKernel's Website:
 
 ## Download Ubuntu 18.04.2 Minimal Image for Odroid XU3/XU4:
 
@@ -69,7 +69,7 @@ sudo update-alternatives --config editor
 ```
 sudo visudo
 
-NOTA PARA SuperCinco: Prueba a usar nano en vez de vi para editar ese fichero,puede que te sea mas fácil.Si no tiene nano instalado lo instalas con el comando.. sudo apt-get install nano
+NOTA PARA SuperCinco: Prueba a usar nano en vez de visudo para editar ese fichero,puede que te sea mas fácil.Si no tiene nano instalado lo instalas con el comando.. sudo apt-get install nano
 sudo nano /etc/sudoers
 ```
 This will open up /etc/sudoers file in editor you configured in first step. Add the following line to the end of the file:
