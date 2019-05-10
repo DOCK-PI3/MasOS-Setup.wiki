@@ -1,4 +1,4 @@
-INSTALAR MasOS EN Odroid XU3 Y XU4
+## INSTALAR MasOS EN Odroid XU3 Y XU4
 
 
 This is a guide on how to build RetroPie on the Odroid XU3/XU4. This is assuming you are starting with a prebuilt image of Ubuntu 16.04 Minimal from HardKernel's Website:
@@ -15,17 +15,17 @@ Extract the .xz file with a program like [7zip](http://www.7-zip.org/download.ht
 
 Write the .img file to your SD card or EMMC module with something like [Win32DiskImager](http://sourceforge.net/projects/win32diskimager/)
 
-## Install RetroPie:
+## Install MasOS:
 
 ### Preliminary steps:
 
 1. As the fresh install of Ubuntu Minimal includes only the root user (password: odroid) a new user has to be created:
 ```
-adduser NameOfYourChoice
+adduser pi
 ```
 2. Add new created user to the sudo group:
 ```
-usermod -a -G sudo NameOfYourChoice
+usermod -a -G sudo pi
 ```
 3. Upgrade system:
 ```
@@ -34,32 +34,32 @@ sudo apt upgrade
 sudo apt dist-upgrade
 shutdown -r now
 ```
-4. Set the locale settings. Below you can find an example for American English:
+4. Set the locale settings. Below you can find an example for Español-spanish:
 ```    
 apt-get install language-pack-en-base
-update-locale LC_ALL="en_US.UTF-8"
-update-locale LANG="en_US.UTF-8"
-update-locale LANGUAGE="en_US.UTF-8"
+update-locale LC_ALL="es_ES.UTF-8"
+update-locale LANG="es_ES.UTF-8"
+update-locale LANGUAGE="es_ES.UTF-8"
 shutdown -r now
 dpkg-reconfigure locales
 ```
 5. Check if all locale variables were correctly set by using the "locale" command. Below you will find an exemplary output: 
 ```
-LANG=en_US.UTF-8
-LANGUAGE=en_US.UTF-8
-LC_CTYPE="en_US.UTF-8"
-LC_NUMERIC="en_US.UTF-8"
-LC_TIME="en_US.UTF-8"
-LC_COLLATE="en_US.UTF-8"
-LC_MONETARY="en_US.UTF-8"
-LC_MESSAGES="en_US.UTF-8"
-LC_PAPER="en_US.UTF-8"
-LC_NAME="en_US.UTF-8"
-LC_ADDRESS="en_US.UTF-8"
-LC_TELEPHONE="en_US.UTF-8"
-LC_MEASUREMENT="en_US.UTF-8"
-LC_IDENTIFICATION="en_US.UTF-8"
-LC_ALL=en_US.UTF-8
+LANG=es_ES.UTF-8
+LANGUAGE=es_ES.UTF-8
+LC_CTYPE="es_ES.UTF-8"
+LC_NUMERIC="es_ES.UTF-8"
+LC_TIME="es_ES.UTF-8"
+LC_COLLATE="es_ES.UTF-8"
+LC_MONETARY="es_ES.UTF-8"
+LC_MESSAGES="es_ES.UTF-8"
+LC_PAPER="es_ES.UTF-8"
+LC_NAME="es_ES.UTF-8"
+LC_ADDRESS="es_ES.UTF-8"
+LC_TELEPHONE="es_ES.UTF-8"
+LC_MEASUREMENT="es_ES.UTF-8"
+LC_IDENTIFICATION="es_ES.UTF-8"
+LC_ALL=es_ES.UTF-8
 ```
 6. Update visudo editor:
 ```
@@ -71,13 +71,13 @@ sudo visudo
 ```
 This will open up /etc/sudoers file in editor you configured in first step. Add the following line to the end of the file:
 ```
-NameOfYourChoice ALL=(ALL) NOPASSWD:ALL
+pi ALL=(ALL) NOPASSWD:ALL
 ```
-This tells sudo that the NameOfYourChoice user doesn't need a password. Save and quit.
+This tells sudo that the pi user doesn't need a password. Save and quit.
 
 8. Remove password for the new created user:
 ```
-sudo passwd -d NameOfYourChoice
+sudo passwd -d pi
 ```
 Test it all worked:
 ```
@@ -93,7 +93,7 @@ Add the following text, save and exit
 ```
 [Service]
 ExecStart=
-ExecStart=-/sbin/agetty -a NameOfYourChoice --noclear %I $TERM
+ExecStart=-/sbin/agetty -a pi --noclear %I $TERM
 ```
 Finally, restart the whole mess:
 ```
@@ -119,7 +119,7 @@ and add the value of the new created variable to "setenv bootargs":
 setenv bootargs "${bootrootfs} ${videoconfig} ${hdmi_phy_control} ${hud_quirks} smsc95xx.macaddr=${macaddr} ${external_watchdog} governor=${governor} ${RetroPie}"
 
 ```
-11. Reboot and log in as the new created user (NameOfYourChoice):
+11. Reboot and log in as the new created user (pi):
 ```
 sudo reboot
 ```
@@ -128,7 +128,7 @@ sudo reboot
 sudo apt install libsdl2-dev
 sudo apt install xorg
 ```
-13. Install the MasOS Setup Script (logged in as NameOfYourChoice)
+13. Install the MasOS Setup Script (logged in as pi)
 ```
 cd
 sudo apt install git
