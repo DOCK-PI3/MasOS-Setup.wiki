@@ -36,7 +36,7 @@ shutdown -r now
 ```
 4. Set the locale settings. Below you can find an example for Español-spanish:
 ```    
-apt-get install language-pack-en-base
+apt-get install language-pack-es-base
 update-locale LC_ALL="es_ES.UTF-8"
 update-locale LANG="es_ES.UTF-8"
 update-locale LANGUAGE="es_ES.UTF-8"
