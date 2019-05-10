@@ -68,6 +68,9 @@ sudo update-alternatives --config editor
 7. Enable NOPASSWD for the new created user:
 ```
 sudo visudo
+
+NOTA PARA SuperCinco: Prueba a usar nano en vez de vi para editar ese fichero,puede que te sea mas fácil.Si no tiene nano instalado lo instalas con el comando.. sudo apt-get install nano
+sudo nano /etc/sudoers
 ```
 This will open up /etc/sudoers file in editor you configured in first step. Add the following line to the end of the file:
 ```
